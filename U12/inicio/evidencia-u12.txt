@@ -1,0 +1,26 @@
+﻿**********************
+Inicio de la transcripción de Windows PowerShell
+Hora de inicio: 20261126233246
+Nombre de usuario: JUANMA\juanj
+Usuario RunAs: JUANMA\juanj
+Nombre de la configuración: 
+Máquina: JUANMA (Microsoft Windows NT 10.0.26200.0)
+Aplicación host: powershell.exe -NoExit -ExecutionPolicy Bypass -File C:\Program Files\JetBrains\IntelliJ IDEA 2025.2\plugins\terminal\shell-integrations\powershell\powershell-integration.ps1 -NoExit -ExecutionPolicy Bypass -File C:\Program Files\JetBrains\IntelliJ IDEA 2025.2\plugins\terminal\shell-integrations\powershell\powershell-integration.ps1 -NoExit -ExecutionPolicy Bypass -File C:\Program Files\JetBrains\IntelliJ IDEA 2025.2\plugins\terminal\shell-integrations\powershell\powershell-integration.ps1
+Id. de proceso: 31496
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+La transcripción ha comenzado. El archivo de salida es evidencia-u12.txt
+PS C:\Users\juanj\Desktop\backend-academico-java-spring\U12\inicio> powershell -ExecutionPolicy Bypass -File .\entrega\demostracion.ps1 -ConFallaPostgres
+
+PS C:\Users\juanj\Desktop\backend-academico-java-spring\U12\inicio> Stop-Transcript
+**********************
+Fin de la transcripción de Windows PowerShell
+Hora de finalización: 20261126233349
+**********************

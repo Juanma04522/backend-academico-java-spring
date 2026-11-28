@@ -4,3 +4,7 @@ target/
 .vscode/
 .DS_Store
 *.log
+body.json
+body2.json
+cookies.txt
+c2.txt
