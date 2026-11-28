@@ -20,3 +20,12 @@ Content-Type: application/json
 
 ### Eliminar alumno: 204
 DELETE {{baseUrl}}/alumnos/1
+
+### Reto: listar sin filtro (mismo contrato de antes, 200 con todos)
+GET {{baseUrl}}/alumnos
+
+### Reto: solo ACTIVO (200, los alumnos recién creados)
+GET {{baseUrl}}/alumnos?estatus=ACTIVO
+
+### Reto: solo BAJA (200 con lista vacía: en esta etapa la API no da de baja)
+GET {{baseUrl}}/alumnos?estatus=BAJA

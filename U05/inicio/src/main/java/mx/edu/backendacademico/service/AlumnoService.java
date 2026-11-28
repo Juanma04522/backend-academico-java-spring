@@ -20,6 +20,12 @@ public class AlumnoService {
         return repository.buscarTodos();
     }
 
+    public List<Alumno> listar(EstatusAlumno estatus) {
+        var todos = repository.buscarTodos();
+        if (estatus == null) return todos;
+        return todos.stream().filter(alumno -> alumno.estatus() == estatus).toList();
+    }
+
     public Alumno buscar(Long id) {
         return repository.buscarPorId(id).orElseThrow(() -> new AlumnoNoEncontradoException(id));
     }
